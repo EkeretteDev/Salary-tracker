@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="log.css" rel="stylesheet">
+</head>
+<body>
+    <form id="theform">
+        <input type="number" placeholder="Type Your Salary">
+
+        <div id="parentdiv">
+            <div >
+                <input type="text" class="exp1" placeholder="Your EXPR">
+                <input type="number" class="amount1" placeholder="Amount">
+                <button type="button" onclick="remove_fn(this)">Remove</button>
+            </div>
+        </div>
+
+        <button type="submit" id="submitbtn">Submit</button>
+        <button type="button" id="addmore" onclick="add_more_fn()">Add More</button>
+
+        <h3>Total EXPR: <span id="mytotal">$</span></h3>
+<h3>SALARY REM: <span id="myrem">$</span></h3>
+    </form>
+
+
+
+
+
+<script src="log.js"></script>
+</body>
+</html>
